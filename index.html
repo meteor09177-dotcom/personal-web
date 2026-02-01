@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Web</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <section class="profile">
+      <img id="photo" src="photo.jpg" alt="photo" />
+      <div class="intro">
+        <h2 id="name-display">載入中...</h2>
+        <div id="info-tags" class="tags"></div>
+        
+        <p id="intro-text"></p>
+        <button id="more-btn">查看更多</button>
+
+        <div class="skills-section">
+          <h4>我的專長</h4>
+          <ul id="skill-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="chat">
+      <div id="chat-box"></div>
+      <div class="input-area">
+        <input id="user-input" type="text" placeholder="想對我說什麼？" />
+        <button id="send-btn">送出</button>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
